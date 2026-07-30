@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="wallpaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161827"/>
+      <stop offset="0.48" stop-color="#24243d"/>
+      <stop offset="1" stop-color="#3b2f57"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#080811" flood-opacity="0.65"/>
+    </filter>
+    <style>
+      .mono { font-family: "JetBrainsMono Nerd Font"; }
+      .text { fill: #cdd6f4; font-size: 22px; }
+      .muted { fill: #6c7086; }
+      .bold { font-weight: 700; }
+      .small { font-size: 18px; }
+      .label { fill: #f8f8f2; font-size: 20px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#wallpaper)"/>
+  <circle cx="1190" cy="110" r="260" fill="#7c83c6" opacity="0.12"/>
+  <circle cx="180" cy="800" r="300" fill="#53618c" opacity="0.13"/>
+
+  <g filter="url(#shadow)">
+    <rect x="58" y="48" width="1324" height="804" rx="18" fill="#11111b" fill-opacity="0.96" stroke="#53618c" stroke-opacity="0.55"/>
+    <path d="M76 48h1288a18 18 0 0 1 18 18v52H58V66a18 18 0 0 1 18-18z" fill="#181825"/>
+    <line x1="58" y1="118" x2="1382" y2="118" stroke="#3b4261"/>
+
+    <circle cx="94" cy="83" r="8" fill="#f38ba8"/>
+    <circle cx="122" cy="83" r="8" fill="#f9e2af"/>
+    <circle cx="150" cy="83" r="8" fill="#a6e3a1"/>
+    <text x="720" y="91" text-anchor="middle" class="mono muted small">fish — sousa-nebula</text>
+    <text x="1340" y="91" text-anchor="end" class="mono muted small">Ghostty</text>
+  </g>
+
+  <!-- Prompt 1: caminho em degradê -->
+  <g class="mono">
+    <rect x="91" y="148" width="116" height="42" rx="7" fill="#3b4261"/>
+    <rect x="207" y="148" width="128" height="42" fill="#665d93"/>
+    <rect x="335" y="148" width="154" height="42" fill="#9178c6"/>
+    <rect x="489" y="148" width="180" height="42" fill="#bd93f9"/>
+    <text x="106" y="176" class="label">󰋜  ~</text>
+    <text x="190" y="180" font-size="44" fill="#3b4261"></text>
+    <text x="230" y="176" class="label">work</text>
+    <text x="318" y="180" font-size="44" fill="#665d93"></text>
+    <text x="360" y="176" class="label">nebula</text>
+    <text x="472" y="180" font-size="44" fill="#9178c6"></text>
+    <text x="516" y="176" class="label">󰊢  config</text>
+    <text x="650" y="180" font-size="44" fill="#bd93f9"></text>
+
+    <rect x="708" y="148" width="174" height="42" rx="21" fill="#53618c"/>
+    <text x="730" y="176" class="label"> main</text>
+    <rect x="896" y="148" width="132" height="42" rx="21" fill="#7c83c6"/>
+    <text x="919" y="176" class="label">!2  +1</text>
+
+    <rect x="1162" y="148" width="158" height="42" rx="21" fill="#53618c"/>
+    <text x="1185" y="176" class="label">󰥔  22:32</text>
+
+    <text x="92" y="235" font-size="27" font-weight="700" fill="#a6e3a1">❯</text>
+    <text x="132" y="235" font-size="22" font-weight="700" fill="#89b4fa">git</text>
+    <text x="178" y="235" class="text" fill="#f2cdcd">status --short</text>
+    <text x="92" y="279" class="text" fill="#f9e2af"> M</text>
+    <text x="130" y="279" class="text">fish/config.fish</text>
+    <text x="92" y="317" class="text" fill="#a6e3a1">A</text>
+    <text x="130" y="317" class="text">fish/conf.d/colors.fish</text>
+    <text x="92" y="355" class="text" fill="#f5c2e7">??</text>
+    <text x="136" y="355" class="text">assets/terminal-preview.png</text>
+
+    <!-- Prompt transitório -->
+    <text x="92" y="414" font-size="25" font-weight="700" fill="#bd93f9">❯</text>
+    <text x="130" y="414" font-size="22" font-weight="700" fill="#89b4fa">git</text>
+    <text x="176" y="414" class="text" fill="#f2cdcd">add README.md assets/terminal-preview.png</text>
+
+    <!-- Prompt 2 -->
+    <rect x="91" y="454" width="116" height="42" rx="7" fill="#3b4261"/>
+    <rect x="207" y="454" width="128" height="42" fill="#665d93"/>
+    <rect x="335" y="454" width="154" height="42" fill="#9178c6"/>
+    <rect x="489" y="454" width="180" height="42" fill="#bd93f9"/>
+    <text x="106" y="482" class="label">󰋜  ~</text>
+    <text x="190" y="486" font-size="44" fill="#3b4261"></text>
+    <text x="230" y="482" class="label">work</text>
+    <text x="318" y="486" font-size="44" fill="#665d93"></text>
+    <text x="360" y="482" class="label">nebula</text>
+    <text x="472" y="486" font-size="44" fill="#9178c6"></text>
+    <text x="516" y="482" class="label">󰊢  config</text>
+    <text x="650" y="486" font-size="44" fill="#bd93f9"></text>
+    <rect x="708" y="454" width="174" height="42" rx="21" fill="#53618c"/>
+    <text x="730" y="482" class="label"> main</text>
+    <rect x="896" y="454" width="190" height="42" rx="21" fill="#f5c2e7"/>
+    <text x="920" y="482" font-size="20" font-weight="700" fill="#11111b">  v1.3.14</text>
+
+    <text x="92" y="541" font-size="27" font-weight="700" fill="#a6e3a1">❯</text>
+    <text x="132" y="541" font-size="22" font-weight="700" fill="#89b4fa">bun</text>
+    <text x="178" y="541" class="text" fill="#f2cdcd">run dev</text>
+    <text x="92" y="590" class="mono" font-size="21" fill="#6c7086">$ vite --host</text>
+    <text x="92" y="640" class="mono" font-size="22" fill="#a6e3a1">  VITE v7.0.0  ready in 284 ms</text>
+    <text x="92" y="686" font-size="22" fill="#89dceb">➜</text>
+    <text x="130" y="686" font-size="22" fill="#cdd6f4">Local:</text>
+    <text x="230" y="686" font-size="22" fill="#89b4fa" text-decoration="underline">http://localhost:5173/</text>
+    <text x="92" y="730" font-size="22" fill="#89dceb">➜</text>
+    <text x="130" y="730" font-size="22" fill="#cdd6f4">Network:</text>
+    <text x="252" y="730" font-size="22" fill="#6c7086">use --host to expose</text>
+
+    <rect x="1066" y="768" width="254" height="42" rx="21" fill="#3b4261"/>
+    <text x="1090" y="796" font-size="19" font-weight="700" fill="#f9e2af">󱎫  284ms</text>
+    <text x="1220" y="796" font-size="19" font-weight="700" fill="#f8f8f2">󰥔  22:32</text>
+  </g>
+</svg>
