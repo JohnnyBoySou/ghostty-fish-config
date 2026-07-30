@@ -6,10 +6,9 @@ uma paleta consistente em todo o terminal.
 
 ## Visual
 
-```text
- ~  work  projeto  󰊢 src     main     v1.3.14 
-❯
-```
+<p align="center">
+  <img src="assets/terminal-preview.png" alt="Preview do tema Sousa Nebula no Ghostty" width="100%">
+</p>
 
 ## Recursos
 
