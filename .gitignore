@@ -1,0 +1,6 @@
+# Nunca publique estado local, variaveis universais ou arquivos de ambiente.
+fish/fish_variables
+*.env
+.env*
+current-theme.conf
+*.bak
